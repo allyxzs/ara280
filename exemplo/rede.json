@@ -1,0 +1,45 @@
+{
+  "materiais": [
+    {
+      "titulo": "Frações com pizza de papel",
+      "disciplina": "matemática",
+      "serie": 6,
+      "tipo": "atividade",
+      "licenca": "CC BY",
+      "autor": "Prof. Helena",
+      "avaliacao": 4.8,
+      "usos": 32,
+      "descricao": "Discos recortáveis.",
+      "token": "token-ficticio-nao-usar-123"
+    },
+    {
+      "titulo": "Experimento do ciclo da água",
+      "disciplina": "ciências",
+      "serie": 5,
+      "tipo": "experimento",
+      "licenca": "CC BY",
+      "autor": "Prof. Marta",
+      "avaliacao": 4.9,
+      "usos": 27,
+      "descricao": "Terrário fechado."
+    }
+  ],
+  "turmas": [
+    {
+      "nome": "6º A",
+      "disciplina": "matemática",
+      "serie": 6,
+      "alunos": 28,
+      "necessidade": "frações"
+    }
+  ],
+  "praticas": [
+    {
+      "titulo": "Bilhete de saída",
+      "disciplina": "geral",
+      "autor": "Prof. Helena",
+      "descricao": "Três linhas ao fim da aula.",
+      "turmas_aplicadas": 6
+    }
+  ]
+}
